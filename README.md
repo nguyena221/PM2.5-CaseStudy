@@ -1,4 +1,4 @@
-﻿# Can Yesterday's Pollution Predict Tomorrow's?
+# Can Yesterday's Pollution Predict Tomorrow's?
 
 A DS 4002 case study created by Annie Nguyen for second-year UVA students, adapted from EAZ Inc.'s [PM2.5 forecasting project](https://github.com/nguyena221/DS4002-project2).
 
@@ -29,7 +29,7 @@ This academic exercise is not official public-health guidance and cannot determi
 | [supplemental_materials/01_EPA_PM_Basics.pdf](supplemental_materials/01_EPA_PM_Basics.pdf) | Accessible EPA reading on particulate matter and why it matters. |
 | [supplemental_materials/02_Evaluating_Forecast_Accuracy.pdf](supplemental_materials/02_Evaluating_Forecast_Accuracy.pdf) | Technical reading on evaluating forecasts, from section 5.8 of Forecasting: Principles and Practice. |
 | [requirements.txt](requirements.txt) | Pinned direct Python dependencies for the notebook. |
-| [References.md](References.md) | Central reference list; currently being completed. The data guide and notebook also credit their sources. |
+| [References.md](References.md) | Reference list for the readings, data, adapted code, measurement history, and model documentation. |
 
 ## Data and forecasting approach
 
