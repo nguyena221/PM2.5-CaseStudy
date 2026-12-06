@@ -1,9 +1,10 @@
-# Direct dependencies for the case-study starter notebook.
+﻿# Direct dependencies for the case-study starter notebook.
 # Versions recorded in the original Project 2 environment (Python 3.14.7).
-# Installation and end-to-end execution still need verification for this case study.
+# Notebook cells verified in the existing environment; fresh installation not separately tested.
 numpy==2.5.3
 pandas==3.0.5
 scipy==1.18.1
 statsmodels==0.15.0
 matplotlib==3.11.1
 ipykernel==7.3.0
+
